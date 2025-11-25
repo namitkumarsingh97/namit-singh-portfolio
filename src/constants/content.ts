@@ -1,3 +1,8 @@
+import fieldAssistLogo from "../assets/logos/fieldassist.svg";
+import laminaarLogo from "../assets/logos/laminaar.svg";
+import newtonLogo from "../assets/logos/newton.svg";
+import providenceLogo from "../assets/logos/providence.svg";
+import heroPortrait from "../assets/profile.jpeg";
 export type { HeroActionVariant } from "../types/content";
 
 import type {
@@ -15,6 +20,8 @@ export const heroContent: HeroContent = {
   roles: ["Software Developer", "Full-Stack Engineer", "Product Crafter"],
   description:
     "Dedicated engineer with 5+ years building resilient, cloud-ready experiences across React, Vue, Node.js, and modern infra. I translate complex workflows into elegant UX, streamline release pipelines, and obsess over performance budgets.",
+  portrait: heroPortrait,
+  portraitAlt: "Portrait of Namit Kumar Singh",
   actions: [
     {
       label: "View Resume",
@@ -42,7 +49,14 @@ export const navLinks = [
 export const skills: SkillCategory[] = [
   {
     title: "Interface Engineering",
-    items: ["React", "Vue", "Next.js", "Tailwind", "Redux Toolkit", "TypeScript"],
+    items: [
+      "React",
+      "Vue",
+      "Next.js",
+      "Tailwind",
+      "Redux Toolkit",
+      "TypeScript",
+    ],
   },
   {
     title: "Systems & APIs",
@@ -54,7 +68,12 @@ export const skills: SkillCategory[] = [
   },
   {
     title: "Practices",
-    items: ["Performance Optimization", "Agile Delivery", "Code Reviews", "System Design"],
+    items: [
+      "Performance Optimization",
+      "Agile Delivery",
+      "Code Reviews",
+      "System Design",
+    ],
   },
 ];
 
@@ -64,6 +83,7 @@ export const experiences: Experience[] = [
     role: "Software Developer",
     start: "Sep 2025",
     end: "Present",
+    logo: fieldAssistLogo,
     summary:
       "Elevating the SFA platform used by FMCG & CPG powerhouses with Vue.js, TypeScript, and real-time analytics.",
     bullets: [
@@ -77,6 +97,7 @@ export const experiences: Experience[] = [
     role: "Software Engineer",
     start: "Nov 2024",
     end: "Aug 2025",
+    logo: providenceLogo,
     summary:
       "Delivered commerce-ready tooling from API tier to delightful cart & checkout experiences.",
     bullets: [
@@ -90,6 +111,7 @@ export const experiences: Experience[] = [
     role: "Associate Software Engineer",
     start: "Mar 2022",
     end: "Nov 2024",
+    logo: laminaarLogo,
     summary:
       "Scaled aviation ops products (ARMS NG, ATSM, tablet) through reusable frontend systems.",
     bullets: [
@@ -103,8 +125,12 @@ export const experiences: Experience[] = [
     role: "Software Engineer Intern",
     start: "May 2021",
     end: "Feb 2022",
-    summary: "Built production-simulated MERN apps under senior mentorship with cloud deployments.",
-    bullets: ["Owned REST API delivery, deployments, and performance experiments."],
+    logo: newtonLogo,
+    summary:
+      "Built production-simulated MERN apps under senior mentorship with cloud deployments.",
+    bullets: [
+      "Owned REST API delivery, deployments, and performance experiments.",
+    ],
     stack: ["MERN", "Cloud"],
   },
 ];

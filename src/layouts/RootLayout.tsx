@@ -8,7 +8,7 @@ export const RootLayout = ({ children }: PropsWithChildren) => {
   }, []);
 
   return (
-    <div className="relative min-h-screen overflow-hidden bg-night pb-10 text-white">
+    <div className="relative min-h-screen overflow-x-hidden bg-night pb-10 text-white">
       <div className="pointer-events-none absolute inset-0">
         <div
           className="absolute inset-0 opacity-40"

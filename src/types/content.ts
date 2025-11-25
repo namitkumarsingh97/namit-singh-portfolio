@@ -16,6 +16,8 @@ export type HeroContent = {
   name: string;
   roles: string[];
   description: string;
+  portrait: string;
+  portraitAlt: string;
   actions: HeroAction[];
   stats: HeroStat[];
 };
@@ -33,6 +35,7 @@ export type Experience = {
   summary: string;
   bullets: string[];
   stack: string[];
+  logo: string;
 };
 
 export type Project = {

@@ -22,13 +22,23 @@ export const Experience = () => {
             <article key={`${exp.company}-${exp.role}`} className="relative">
               <span className="absolute -left-11 mt-2 h-5 w-5 rounded-full border border-neon/70 bg-night shadow-glow" />
               <div className="rounded-3xl border border-white/10 bg-white/5 p-6 backdrop-blur">
-                <div className="flex flex-wrap items-start justify-between gap-2">
-                  <div>
-                    <p className="text-sm uppercase tracking-wide text-neon">
-                      {exp.start} — {exp.end}
-                    </p>
-                    <h3 className="font-display text-2xl text-white">{exp.role}</h3>
-                    <p className="text-white/70">{exp.company}</p>
+                <div className="flex flex-wrap items-start justify-between gap-4">
+                  <div className="flex items-center gap-3 text-left">
+                    {exp.logo && (
+                      <img
+                        src={exp.logo}
+                        alt={`${exp.company} logo`}
+                        className="h-12 w-12 rounded-2xl border border-white/10 bg-night/40 p-2"
+                        loading="lazy"
+                      />
+                    )}
+                    <div>
+                      <p className="text-sm uppercase tracking-wide text-neon">
+                        {exp.start} — {exp.end}
+                      </p>
+                      <h3 className="font-display text-2xl text-white">{exp.role}</h3>
+                      <p className="text-white/70">{exp.company}</p>
+                    </div>
                   </div>
                   <div className="flex flex-wrap gap-2 text-xs uppercase tracking-wide text-white/60">
                     {exp.stack.map((tag) => (
